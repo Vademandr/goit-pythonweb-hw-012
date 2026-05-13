@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "goit-pythonweb-hw-012"
+version = "1.0.0"
+description = "Contacts REST API with Auth (GoIT HW-12)"
+authors = ["Student"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = {extras = ["standard"], version = "^0.30.0"}
+sqlalchemy = "^2.0.0"
+asyncpg = "^0.29.0"
+alembic = "^1.13.0"
+pydantic = {extras = ["email"], version = "^2.7.0"}
+pydantic-settings = "^2.3.0"
+python-dotenv = "^1.0.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+bcrypt = ">=3.2.2,<4.0"
+python-multipart = "^0.0.9"
+fastapi-mail = "^1.4.1"
+cloudinary = "^1.40.0"
+slowapi = "^0.1.9"
+jinja2 = "^3.1.4"
+redis = {extras = ["hiredis"], version = "^5.0.0"}
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-asyncio = "^0.23.0"
+httpx = "^0.27.0"
+pytest-cov = "^5.0.0"
+Sphinx = "^7.0.0"
+sphinx-rtd-theme = "^2.0.0"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
